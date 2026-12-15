@@ -1,6 +1,6 @@
 # Yükseköğretimde Öğrenci Terkinin Tahmini: Karşılaştırmalı ML ve XAI Yaklaşımı
 
-Bu depo, Portekiz'deki bir yükseköğretim kurumundan elde edilen verilerle öğrenci terkini (dropout) tahmin etmeye yönelik geliştirilen akademik çalışmanın kaynak kodlarını içermektedir[cite: 6]. [cite_start]Çalışma, makine öğrenmesi modellerini **Açıklanabilir Yapay Zeka (XAI)** teknikleriyle birleştirerek şeffaf bir karar destek mekanizması sunar.
+Bu depo, Portekiz'deki bir yükseköğretim kurumundan elde edilen verilerle öğrenci terkini (dropout) tahmin etmeye yönelik geliştirilen akademik çalışmanın kaynak kodlarını içermektedir. Çalışma, makine öğrenmesi modellerini **Açıklanabilir Yapay Zeka (XAI)** teknikleriyle birleştirerek şeffaf bir karar destek mekanizması sunar.
 
 ## 🚀 Öne Çıkan Özellikler
 * **Veri Sızıntısı (Data Leakage) Önleme:** SMOTE algoritması, `imblearn.pipeline` yapısı kullanılarak her çapraz doğrulama katlantısında ayrı ayrı uygulanmıştır.
@@ -15,12 +15,13 @@ Bu depo, Portekiz'deki bir yükseköğretim kurumundan elde edilen verilerle ö�
 
 ## 📂 Dosya Yapısı
 * `Student_Dropout_Analysis_XAI.ipynb`: Veri ön işleme, modelleme ve SHAP analizlerini içeren ana notebook.
-* `requirements.txt`: Çalışmanın tekrarlanabilirliği için gerekli kütüphane versiyonları (scikit-learn, lightgbm, shap, vb.).
+* `requirements.txt`: Notebook'un ihtiyaç duyduğu kütüphaneler (scikit-learn, imbalanced-learn, lightgbm, xgboost, shap vb.).
 
 ## 🛠️ Kurulum ve Çalıştırma
 1. Bu depoyu klonlayın:
    ```bash
-   git clone https://github.com/elifnuroksuz/Student-Dropout-Prediction.git
+   git clone https://github.com/elifnuroksuzz/Student-Dropout-Prediction-XAI.git
+   cd Student-Dropout-Prediction-XAI
    ```
 2. Gerekli kütüphaneleri yükleyin:
    ```bash
